@@ -62,7 +62,7 @@ static volatile LONG    g_running         = 1;
 static volatile LONG    g_paused          = 0;
 static volatile LONG    g_momentary_mode  = 0; /* 0 = latching toggle switch, 1 = momentary push */
 static int              g_active_sw_idx   = -1;
-static const char      *g_script_path     = "blink.lua";
+static const char      *g_script_path     = "app.lua";
 
 static int find_led_index(gpio_num_t gpio_num) {
     for (int i = 0; i < NUM_LEDS; ++i) {

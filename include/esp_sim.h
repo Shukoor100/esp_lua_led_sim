@@ -46,7 +46,7 @@ void vTaskDelay(uint32_t ticks_ms);
 /* Simulator lifecycle helper so app_main() can exit cleanly when window closes */
 bool sim_is_running(void);
 
-/* Script path passed via argv[1], or default "blink.lua" */
+/* Script path passed via argv[1], or default "app.lua" */
 const char *sim_get_script_path(void);
 
 /* Entry point implemented by src/app_main.c (just like ESP-IDF) */
