@@ -14,6 +14,7 @@ Lua 5.4 runs in a background thread and interacts with the GUI through ESP-IDF-s
   - **Switch window:** 4 switch controls with `Mode: Toggle Switch` / `Mode: Momentary Push` and `All Switches Off`.
 - `src/app_main.c` — Registers GPIO constants and functions in Lua 5.4 and executes `blink.lua` (or a script path passed via `argv[1]`).
 - `blink.lua` — Example script that polls all 4 switch pins every 50 ms (`gpio_get_level`) and mirrors their states to the 4 LEDs (`gpio_set_level`).
+- `vendor/lua-5.4.7/` — Vendored Lua 5.4.7 C sources.
 - `build.bat` — Builds `esp_led_sim.exe` using MinGW `gcc`.
 
 ## Lua API
@@ -29,7 +30,7 @@ Lua 5.4 runs in a background thread and interacts with the GUI through ESP-IDF-s
 
 ## Prerequisites
 - Windows with MinGW (`gcc` on `PATH`)
-- Lua 5.4 C source files placed in `vendor\lua\` (so `vendor\lua\lua.h` exists, or update `LUA_SRC` in `build.bat`)
+- Lua 5.4.7 is vendored under `vendor/lua-5.4.7/` — no separate Lua installation required.
 
 ## Build & Run
 ```bat
