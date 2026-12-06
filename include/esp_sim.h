@@ -1,5 +1,5 @@
-#ifndef GPIO_SIM_H
-#define GPIO_SIM_H
+#ifndef ESP_SIM_H
+#define ESP_SIM_H
 
 #include <stdint.h>
 #include <stdbool.h>
@@ -56,4 +56,4 @@ void app_main(void);
 }
 #endif
 
-#endif /* GPIO_SIM_H */
+#endif /* ESP_SIM_H */

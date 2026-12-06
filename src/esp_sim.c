@@ -4,7 +4,7 @@
 #include <stdio.h>
 #include <stdlib.h>
 
-#include "gpio_sim.h"
+#include "esp_sim.h"
 
 #define NUM_LEDS      4
 #define NUM_SWITCHES  4

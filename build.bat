@@ -27,7 +27,7 @@ for %%f in (%LUA_SRC%\*.c) do (
 )
 
 echo Building esp_led_sim.exe (C + Lua 5.4 + Win32)...
-gcc -O2 -Wall -Wextra -Iinclude -I"%LUA_SRC%" src\gpio_sim.c src\app_main.c !LUA_OBJS! -o esp_led_sim.exe -lgdi32 -luser32 -static
+gcc -O2 -Wall -Wextra -Iinclude -I"%LUA_SRC%" src\esp_sim.c src\app_main.c !LUA_OBJS! -o esp_led_sim.exe -lgdi32 -luser32 -static
 if errorlevel 1 exit /b 1
 
 echo Built esp_led_sim.exe successfully!

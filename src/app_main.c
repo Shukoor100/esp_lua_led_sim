@@ -1,6 +1,6 @@
 #include <stdio.h>
 
-#include "gpio_sim.h"
+#include "esp_sim.h"
 #include "lua.h"
 #include "lauxlib.h"
 #include "lualib.h"

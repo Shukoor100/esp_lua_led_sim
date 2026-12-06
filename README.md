@@ -8,8 +8,8 @@ A lightweight Windows GUI simulator providing two interactive windows for protot
 Lua 5.4 runs in a background thread and interacts with the GUI through ESP-IDF-style GPIO bindings (`gpio_set_direction`, `gpio_get_level`, `gpio_set_level`, `delay_ms`).
 
 ## Project Structure
-- `include/gpio_sim.h` — ESP-IDF-style GPIO interface for LED output pins and switch input pins.
-- `src/gpio_sim.c` — Win32 double-buffered GUI creating two windows:
+- `include/esp_sim.h` — ESP-IDF-style GPIO interface for LED output pins and switch input pins.
+- `src/esp_sim.c` — Win32 double-buffered GUI creating two windows:
   - **LED window:** `Pause Blink` / `Resume Blink`, `All LEDs Off`, and manual LED toggling when paused.
   - **Switch window:** 4 switch controls with `Mode: Toggle Switch` / `Mode: Momentary Push` and `All Switches Off`.
 - `src/app_main.c` — Registers GPIO constants and functions in Lua 5.4 and executes `blink.lua` (or a script path passed via `argv[1]`).
