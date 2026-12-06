@@ -1,1 +1,8 @@
 build/
+*.exe
+*.o
+*.obj
+*.a
+*.lib
+*.pdb
+*.ilk
