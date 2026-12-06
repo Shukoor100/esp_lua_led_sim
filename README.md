@@ -12,8 +12,8 @@ Lua 5.4 runs in a background thread and interacts with the GUI through ESP-IDF-s
 - `src/esp_sim.c` — Win32 double-buffered GUI creating two windows:
   - **LED window:** `Pause Blink` / `Resume Blink`, `All LEDs Off`, and manual LED toggling when paused.
   - **Switch window:** 4 switch controls with `Mode: Toggle Switch` / `Mode: Momentary Push` and `All Switches Off`.
-- `src/app_main.c` — Registers GPIO constants and functions in Lua 5.4 and executes `blink.lua` (or a script path passed via `argv[1]`).
-- `blink.lua` — Example script that polls all 4 switch pins every 50 ms (`gpio_get_level`) and mirrors their states to the 4 LEDs (`gpio_set_level`).
+- `src/app_main.c` — Registers GPIO constants and functions in Lua 5.4 and executes `app.lua` (or a script path passed via `argv[1]`).
+- `app.lua` — Example script that polls all 4 switch pins every 50 ms (`gpio_get_level`) and mirrors their states to the 4 LEDs (`gpio_set_level`).
 - `vendor/lua-5.4.7/` — Vendored Lua 5.4.7 C sources.
 - `build.bat` — Builds `esp_led_sim.exe` using MinGW `gcc`.
 
